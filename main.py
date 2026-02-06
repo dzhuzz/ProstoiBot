@@ -14,7 +14,7 @@ dp = Dispatcher()
 
 @dp.message(CommandStart())
 async def command_start_handler(message: Message) -> None:
-    await message.answer(f"Привет, {html.bold(message.from_user.full_name)}! Отправь мне сообщение — я повторю.")
+    await message.answer(f"Привет, {html.bold(message.from_user.full_name)}! Отправь мне сообщение — я повторю. fuck")
 
 @dp.message()
 async def echo_handler(message: Message) -> None:
